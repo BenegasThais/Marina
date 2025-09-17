@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Diario de Marina</title>
+  <link rel="stylesheet" href="marina.css">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Raleway:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header class="portada">
+  <h1 class="logo">Marina's Diary </h1>
+  <p class="subtitulo">"Escribo para no olvidar, y para olvidar al mismo tiempo."</p>
+</header>
+
+<section class="intro">
+  <h2>Cómo empezó todo</h2>
+  <p>No soy quien crees. Soy alguien que escribe desde una habitación que no ves, con palabras que tal vez nunca leas. Pero si llegaste aquí… ya eres parte de la historia.</p>
+</section>
+
+<section class="diario">
+  <h2>Secciones del diario</h2>
+  <div class="cards">
+    <a href="poemas.html" class="card">
+      <img src="poemas.jpeg" alt="Poemas cortos">
+      <p>Poemas cortos</p>
+    </a>
+    <a href="diario.html" class="card">
+      <img src="diario.jpeg" alt="Fragmentos de diario">
+      <p>Fragmentos de diario</p>
+    </a>
+  </div>
+</section>
+
+<section class="mensaje-central">
+  <p>Este es mi rincón escondido en internet. Aquí guardo versos, cartas que nunca envié y días que preferiría olvidar. O recordar.</p>
+  <div class="botones">
+    <a href="recuerdos.html" class="btn btn-secundario">📷 Ver mis recuerdos</a>
+  </div>
+</section>
+
+<section class="sobre-mi">
+  <img src="marina.jpeg" alt="Foto artística de Marina">
+  <div>
+    <h2>Quién soy… o quién quiero ser</h2>
+    <p>Me llamo Marina… o tal vez no. Soy una persona de entre 60 y 6 seis años. Escribo porque cuando no lo hago, me ahogo un poco.</p>
+  </div>
+</section>
+
+<script>
+  const poemas = ["poema1", "poema2", "poema3"];
+  document.getElementById("btnPoema").addEventListener("click", () => {
+    const randomPoema = poemas[Math.floor(Math.random() * poemas.length)];
+    window.location.href = `poemas.html#${randomPoema}`;
+  });
+</script>
+
+</body>
+</html>

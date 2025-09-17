@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Poemas | Luna en Silencio</title>
+  <link rel="stylesheet" href="poemas.css">
+</head>
+<body>
+
+<main class="contenido">
+  <h1>Poemas cortos</h1>
+
+  <article id="poema1" class="poema">
+    <h2>Poema 1</h2>
+    <p>"Espero tus sonidos,<br>con el alma despierta <br>como una ola fragil <br> que asciende hasta tus labios y se quiebra."</p>
+  </article>
+
+  <article id="poema2" class="poema">
+    <h2>Poema 2</h2>
+    <p>"Fundaría memorias para no llamarlos<br>para poder llamarlos<br>con una nombre que borre su infortunio."</p>
+  </article>
+
+  <article id="poema3" class="poema">
+    <h2>Poema 3</h2>
+    <p>"Ella sabe imitarme <br> pero quizas ignora <br> que en realidad soy yo quien la repite <br> pues no conozco el modo <br> de huir de su reflejo."</p>
+  </article>
+
+    <article id="poema4" class="poema">
+    <h2>Poema 4</h2>
+    <p>"A solas con tu nombre <br> se llenan los rincones añorados <br> de asombros y palabras <br> y se cierra el abismo. <br> Ya no existen pretextos. <br> y el perfume indeciso de la noche <br> desteje las nostalgias."</p>
+  </article>
+
+    <article id="poema5" class="poema">
+    <h2>Poema 5</h2>
+    <p>"Ya sos parte de mi piel y no otra ausencia. <br> Y le pones un rostro a mis palabras."</p>
+  </article>
+
+    <article id="poema6" class="poema">
+    <h2>Poema 6</h2>
+    <p>"Camino por mi piel y escribo a solas <br> con un amor de tiza que diobuja la lluvia <br> como un mar que se queja."</p>
+  </article>
+
+    <article id="poema7" class="poema">
+    <h2>Poema 7</h2>
+    <p>"A veces me hace falta<br> ese sabor lejano <br> de lo que ya se ha ido, <br> como si no alcanzara <br> con guardar los paisajes <br> que se repita la historia."</p>
+  </article>
+
+    <article id="poema8" class="poema">
+    <h2>Poema 8</h2>
+    <p>"Era otra, quizás, la otra lluvia <br> donde se refugiaba la esperanza <br> con el remoto aliento <br> de lo desconocido <br> y el horizonte incierto <br> de lo que no alcanza."</p>
+  </article>
+
+    <article id="poema9" class="poema">
+    <h2>Poema 9</h2>
+    <p>"Ella sabe imitarme <br> pero quizas ignora <br> que en realidad soy yo quien la repite <br> pues no conozco el modo <br> de huir de su reflejo."</p>
+  </article>
+
+  <article id="poema10" class="poema">
+    <h2>Poema 10</h2>
+    <p>"Tu nombre solitario <br> resuena tercamente en mis palabras <br> como si todo el aire de la noche <br> repitiera tu ausencia"</p>
+  </article>
+
+  <article id="poema11" class="poema">
+    <h2>Poema 11</h2>
+    <p>"Tiembla. <br> Todo tiembla. <br> Todo tiembla dentro mi y afuera, una quietud <br> inmovil, estatica, me envuelve, me rodea, me penetra <br> y me asfixia."</p>
+  </article>
+
+  <article id="poema12" class="poema">
+    <h2>Poema 12</h2>
+    <p>"Su borrosa silueta <br> deambula por la noche interminable <br> como un ave de presa y cenizas <br> sin detenerse nunca."</p>
+  </article>
+
+  <article id="poema13" class="poema">
+    <h2>Poema 13</h2>
+    <p>"Yo no quisiera hablarte <br> de las huellas de polvo en mi mirada <br> de las antiguas voces que resuenan <br> en la intacta planicie del recuerdo..."</p>
+  </article>
+
+  <article id="poema14" class="poema">
+    <h2>Poema 14</h2>
+    <p>"Tuviste un lago entero <br> para observar tu pena: <br> qtengo mi espejo en vos <br> pero mi llanto en rio <br> y corre y grita y me libera. <br> Rompe en añicos <br> mi lagrima en tu pena <br> y en la orilla <br>  las dos nos abrazamos. <br> Luego vuelvo yo sola <br>  como solo yo puedo. <br> Por el mismo camino <br>  donde perdí me encuentr: <br> una paz como un lago, <br> una voz como un río."</p>
+  </article>
+
+
+      <div class="botones">
+    <button class="btn btn-secundario" onclick="location.href='principal.html'">← Volver al inicio</button>
+  </div>
+</main>
+
+<script>
+  const poemas = ["poema1", "poema2", "poema3"];
+  document.getElementById("btnPoema").addEventListener("click", () => {
+    const randomPoema = poemas[Math.floor(Math.random() * poemas.length)];
+    window.location.href = `poemas.html#${randomPoema}`;
+  });
+</script>
+
+</main>
+
+</body>
+</html>

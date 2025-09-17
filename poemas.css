@@ -1,0 +1,64 @@
+@import url('https://fonts.googleapis.com/css2?family=Amatic+SC&display=swap');
+
+body {
+  background-color: #fff8f0;
+  font-family: 'Raleway', sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+h1, h2 {
+  text-align: center;
+  color: #8b5e83;
+}
+
+.poema {
+  background: #ffe6e6;
+  margin: 1.5rem auto;
+  padding: 1rem;
+  border-radius: 10px;
+  max-width: 600px;
+  box-shadow: 0px 4px 6px rgba(0,0,0,0.1);
+}
+
+.botones {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  margin-top: 2rem;
+}
+
+/* Botones */
+.btn {
+  padding: 0.8rem 1.5rem;
+  border-radius: 50px;
+  font-weight: bold;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-decoration: none;
+}
+
+.btn-principal {
+  background: linear-gradient(90deg, #ff8fb1, #ffb6c1);
+  border: none;
+  color: white;
+  box-shadow: 0 4px 10px rgba(255,143,177,0.4);
+}
+
+.btn-principal:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 15px rgba(255,143,177,0.6);
+}
+
+.btn-secundario {
+  background: white;
+  border: 2px solid #ff8fb1;
+  color: #ff8fb1;
+}
+
+.btn-secundario:hover {
+  background: #ff8fb1;
+  color: white;
+  box-shadow: 0 6px 15px rgba(255,143,177,0.4);
+}

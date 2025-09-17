@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Recuerdos | Luna en Silencio</title>
+  <link rel="stylesheet" href="recuerdos.css">
+</head>
+<body>
+
+<main class="contenido">
+  <h1>Fotos y recuerdos</h1>
+
+  <div class="cards">
+    <div class="card">
+      <img src="Cursive Handwriting Practice.jpeg" alt="Recuerdo 1">
+      <p>Una tarde en el taller.</p>
+    </div>
+    <div class="card">
+      <img src="joda.jpeg" alt="Recuerdo 2">
+      <p>Mi primer baile.</p>
+    </div>
+    <div class="card">
+      <img src="milo.jpeg" alt="Recuerdo 3">
+      <p>De vuelta a casa con Milo</p>
+    </div>
+  </div>
+
+    <div class="botones">
+    <button class="btn btn-secundario" onclick="location.href='principal.html'">← Volver al inicio</button>
+  </div>
+</main>
+
+<script>
+  const poemas = ["poema1", "poema2", "poema3"];
+  document.getElementById("btnPoema").addEventListener("click", () => {
+    const randomPoema = poemas[Math.floor(Math.random() * poemas.length)];
+    window.location.href = `poemas.html#${randomPoema}`;
+  });
+</script>
+
+</main>
+
+</body>
+</html>
